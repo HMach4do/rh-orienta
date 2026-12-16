@@ -1,0 +1,20 @@
+/* Acabamento comum a todas as páginas do RH Orienta (estilo iOS) */
+html{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;text-rendering:optimizeLegibility}
+body,body *:not(svg):not(svg *):not(code):not(.code){font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Inter,Roboto,Helvetica,Arial,sans-serif!important}
+
+/* Episódios 1 e 2 */
+body.ep{background:#f2f4f8!important}
+body.ep main,body.ep article.page{background:transparent!important}
+body.ep article.page,body.ep .ep-card{border-radius:28px!important;overflow:hidden!important;background:#fff!important;box-shadow:0 1px 2px #0000000a,0 18px 50px #0b1f4d14!important}
+body.ep .section{border-top-color:#e5e9f2!important}
+body.ep .step,body.ep .compare article,body.ep .upgrade-steps li{border:0!important;border-radius:18px!important;background:#f5f7fb!important;box-shadow:none!important}
+body.ep .alert,body.ep .security-note,body.ep .upgrade-note{border-radius:16px!important}
+body.ep .link-button{border-radius:999px!important}
+body.ep a[href="/"]{border-radius:999px!important;text-decoration:none!important;box-shadow:0 1px 2px #0000000f}
+body.ep a[href="/"]::before{content:"‹ "}
+
+/* Página inicial */
+body.home .episode{border-radius:22px!important;border:0!important;background:rgba(255,255,255,.94)!important;box-shadow:0 10px 30px #04113640!important;transition:transform .2s,box-shadow .2s}
+body.home .episode:hover{transform:translateY(-2px);box-shadow:0 16px 36px #04113650!important}
+body.home .number{border-radius:50%!important;background:linear-gradient(140deg,#1749d8,#3a72f0)!important}
+body.home h1{font-weight:700!important;letter-spacing:-.05em!important}

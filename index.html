@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#07163d">
+<meta name="description" content="Todos os episódios do RH Orienta, a trilha de orientações do RH para gestores da Império.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="RH Orienta | Império">
+<meta property="og:description" content="Acesse os episódios da trilha de orientações do RH para gestores.">
+<title>RH Orienta | Império</title>
+<link rel="stylesheet" href="/premium.css">
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;color:#f5f5f7;background:#050c22;overflow-x:hidden}
+.glow{position:fixed;inset:-20% -10% auto;height:90vh;background:radial-gradient(ellipse at 50% 0,#2b5cff 0,rgba(43,92,255,.35) 30%,transparent 65%);filter:blur(10px);pointer-events:none;z-index:0}
+.grain{position:fixed;inset:0;background:radial-gradient(circle at 20% 80%,rgba(106,92,255,.18),transparent 40%);pointer-events:none;z-index:0}
+main{position:relative;z-index:1;width:min(100% - 2.5rem,46rem);margin:0 auto;padding:clamp(3rem,10vw,6rem) 0 4rem}
+header{text-align:center;margin-bottom:3.4rem}
+.logo{width:11rem;max-width:60%;height:auto;display:block;margin:0 auto 2.2rem;opacity:.95}
+.eyebrow{display:inline-block;margin-bottom:1rem;padding:.4rem .9rem;border-radius:999px;border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.06);backdrop-filter:blur(10px);font-size:.78rem;font-weight:600;letter-spacing:.08em;color:#c7d4ff}
+h1{margin:0;font-size:clamp(3.2rem,12vw,5.4rem);line-height:.95;font-weight:700;letter-spacing:-.055em;background:linear-gradient(180deg,#fff 30%,#a9bdff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.intro{margin:1.2rem auto 0;max-width:32ch;color:#a1a1b5;font-size:1.15rem;line-height:1.5}
+h2{margin:0 0 1rem;font-size:.85rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:#8e8ea8}
+ul{margin:0;padding:0;list-style:none;display:grid;gap:.9rem}
+.episode{position:relative;display:grid;grid-template-columns:auto 1fr auto;gap:1.1rem;align-items:center;padding:1.3rem 1.4rem;border-radius:1.6rem;background:linear-gradient(180deg,rgba(255,255,255,.09),rgba(255,255,255,.04));box-shadow:inset 0 0 0 1px rgba(255,255,255,.10),inset 0 1px 0 rgba(255,255,255,.14),0 20px 40px rgba(0,0,0,.35);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);color:#f5f5f7;text-decoration:none;transition:transform .4s cubic-bezier(.2,.8,.2,1),background .3s}
+.episode:hover{transform:translateY(-3px) scale(1.01);background:linear-gradient(180deg,rgba(255,255,255,.14),rgba(255,255,255,.06))}
+.episode:focus-visible{outline:2px solid #7aa2ff;outline-offset:4px}
+.number{display:grid;place-items:center;width:3.3rem;height:3.3rem;border-radius:1rem;font-size:1.2rem;font-weight:700;color:#fff;background:linear-gradient(140deg,#2b63ee,#6a5cff);box-shadow:inset 0 1px 0 rgba(255,255,255,.3),0 8px 20px rgba(43,99,238,.4)}
+.label{display:block;color:#9fb3ff;font-size:.8rem;font-weight:600;margin-bottom:.25rem}
+.title{display:block;font-size:clamp(1.02rem,4.4vw,1.22rem);line-height:1.3;font-weight:600;letter-spacing:-.01em}
+.arrow{font-size:1.5rem;color:#8e8ea8;transition:transform .3s,color .3s}.episode:hover .arrow{transform:translateX(4px);color:#fff}
+footer{margin-top:3rem;text-align:center;color:#6e6e85;font-size:.82rem}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .9s cubic-bezier(.2,.8,.2,1),transform .9s cubic-bezier(.2,.8,.2,1)}.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
+@media(max-width:420px){.episode{padding:1rem;gap:.8rem}.number{width:2.8rem;height:2.8rem}.arrow{display:none}.episode{grid-template-columns:auto 1fr}}
+</style>
+</head>
+<body>
+<div class="glow"></div><div class="grain"></div>
+<main>
+<header class="reveal">
+<img class="logo" src="/imperio-branco.png" alt="Império Móveis e Eletro">
+<span class="eyebrow">TRILHA DE ORIENTAÇÕES DO RH</span>
+<h1>RH Orienta</h1>
+<p class="intro">Orientações do RH para o dia a dia de quem lidera equipes na Império.</p>
+</header>
+<section aria-labelledby="episodios">
+<h2 id="episodios" class="reveal">Episódios</h2>
+<ul>
+<li class="reveal"><a class="episode" href="/episodio-1/"><span class="number" aria-hidden="true">01</span><span><span class="label">Episódio 1</span><span class="title">Como receber um novo colaborador na equipe?</span></span><span class="arrow" aria-hidden="true">›</span></a></li>
+<li class="reveal"><a class="episode" href="/episodio-2/"><span class="number" aria-hidden="true">02</span><span><span class="label">Episódio 2</span><span class="title">Banco do Brasil e seu salário</span></span><span class="arrow" aria-hidden="true">›</span></a></li>
+<li class="reveal"><a class="episode" href="/episodio-3/"><span class="number" aria-hidden="true">03</span><span><span class="label">Episódio 3</span><span class="title">Useflow: o que é e como acessar</span></span><span class="arrow" aria-hidden="true">›</span></a></li>
+</ul>
+</section>
+<footer>Comunicação Interna · Recursos Humanos · Império Móveis e Eletro</footer>
+</main>
+<script>
+(function(){var els=document.querySelectorAll('.reveal');if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return}
+var i=0,io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){var t=e.target;setTimeout(function(){t.classList.add('in')},(i++)*90);io.unobserve(t)}})},{threshold:.1});els.forEach(function(e){io.observe(e)})})();
+</script>
+</body>
+</html>
